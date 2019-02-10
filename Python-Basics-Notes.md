@@ -33,7 +33,7 @@ A _data type_ is a category of value and every value belongs to exactly one data
 * String
 * Boolean  
  
-Like any other value, Boolean values are used in expressions and can be stored in variables. If you don’t use the proper case or you try to use True and False for variable names, Python will give you an error message.  
+Like any other value, Boolean values are used in expressions and can be stored in variables(1). If you don’t use the proper case(2) or you try to use True and False for variable names(3), Python will give you an error message.  
 
 `>>> spam = True     # (1)`  
 `>>> spam`  
