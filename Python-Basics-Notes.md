@@ -33,8 +33,8 @@ A _data type_ is a category of value and every value belongs to exactly one data
 * String
 
 Concatenation joins the string together.  
-String Replication 
-`"Hello" + "!" * 3` output will be `'Hello!!!` 
+String Replication  
+`"Hello" + "!" * 3` output will be `'Hello!!!'` 
 
  
 
