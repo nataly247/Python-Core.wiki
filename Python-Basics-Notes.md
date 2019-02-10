@@ -7,11 +7,11 @@ Welcome to the Python-Core wiki!
 ***
 
 ### Expression
-**Expression** is the most basic kind of programming instruction in the Python language.  
+_Expression_ is the most basic kind of programming instruction in the Python language.  
 
-Expression = values + operators  
+**Expression = values + operators**  
 
-Expressions always evaluate - reduce down to a single value.  
+Expressions always _evaluate_ - reduce down to a single value.  
 
 
 ### Operators:
