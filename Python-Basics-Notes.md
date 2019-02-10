@@ -32,6 +32,7 @@ A _data type_ is a category of value and every value belongs to exactly one data
 * Float
 * String
 * Boolean 
+`<iframe src="https://trinket.io/embed/python3/2e61d472c3?runMode=console" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe>`
 
 Concatenation joins the string together.  
 String Replication  
