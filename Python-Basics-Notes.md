@@ -39,13 +39,13 @@ Like any other value, Boolean values are used in expressions and can be stored i
 `>>> spam`  
 `True`  
 `>>> true            # (2)`  
-`Traceback (most recent call last):`
-`  File "<stdin>", line 1, in <module>`
-`NameError: name 'true' is not defined`
-`>>> True = 2 + 2    # (3)`
-`  File "<stdin>", line 1`
-`SyntaxError: can't assign to keyword`
-`>>> `
+`Traceback (most recent call last):`  
+`  File "<stdin>", line 1, in <module>`  
+`NameError: name 'true' is not defined`  
+`>>> True = 2 + 2    # (3)`  
+`  File "<stdin>", line 1`  
+`SyntaxError: can't assign to keyword`  
+`>>> `  
 
 Concatenation joins the string together.  
 String Replication  
