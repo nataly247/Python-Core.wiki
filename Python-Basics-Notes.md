@@ -35,10 +35,10 @@ A _data type_ is a category of value and every value belongs to exactly one data
  
 Like any other value, Boolean values are used in expressions and can be stored in variables. If you don’t use the proper case or you try to use True and False for variable names, Python will give you an error message.  
 
-`>>> spam = True     # (1)`
-`>>> spam`
-`True`
-`>>> true            # (2)`
+`>>> spam = True     # (1)`  
+`>>> spam`  
+`True`  
+`>>> true            # (2)`  
 `Traceback (most recent call last):`
 `  File "<stdin>", line 1, in <module>`
 `NameError: name 'true' is not defined`
