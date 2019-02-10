@@ -19,7 +19,21 @@ Expressions always _evaluate_ - reduce down to a single value.
 -\
 *\    \# note that multiplication is done with an asterisk * not with x  
 \    
-%     
+% 
+
+### Order of operations:
+1) Parentheses
+2) Multiplication / Division
+3) Addition / Substruction
+
+### Data Types
+A _data type_ is a category of value and every value belongs to exactly one data type.
+* Integer
+* Float
+* String
+
+Concatenation joins the string together.
+String Replication `Alice * 3`
  
 
 
