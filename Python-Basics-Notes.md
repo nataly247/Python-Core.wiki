@@ -33,7 +33,19 @@ A _data type_ is a category of value and every value belongs to exactly one data
 * String
 * Boolean  
  
-<iframe src="https://trinket.io/embed/python3/2e61d472c3?runMode=console" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe>
+Like any other value, Boolean values are used in expressions and can be stored in variables. If you don’t use the proper case or you try to use True and False for variable names, Python will give you an error message.  
+
+`>>> spam = True     # (1)
+>>> spam
+True
+>>> true            # (2)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+NameError: name 'true' is not defined
+>>> True = 2 + 2    # (3)
+  File "<stdin>", line 1
+SyntaxError: can't assign to keyword
+>>> `
 
 Concatenation joins the string together.  
 String Replication  
