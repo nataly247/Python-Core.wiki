@@ -15,8 +15,8 @@ Expressions always evaluate - reduce down to a single value.
 +\
 -\
 *\    # note that multiplication is done with an asterisk * not with x
-\/     # devision
-%     # 
+\/    
+%     
  
 
 
