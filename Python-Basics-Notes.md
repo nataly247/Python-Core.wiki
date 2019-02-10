@@ -14,9 +14,9 @@ Expressions always evaluate - reduce down to a single value.
 ### Operators:
 +\
 -\
-*\     #\ note that multiplication is done with an asterisk * not with x
-/\     #\ devision
-%\     #\ 
+*\    # note that multiplication is done with an asterisk * not with x
+/     # devision
+%     # 
  
 
 
