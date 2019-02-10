@@ -32,8 +32,10 @@ A _data type_ is a category of value and every value belongs to exactly one data
 * Float
 * String
 
-Concatenation joins the string together.
-String Replication `Alice * 3`
+Concatenation joins the string together.  
+String Replication 
+`"Hello" + "!" * 3` output will be `'Hello!!!` 
+
  
 
 
